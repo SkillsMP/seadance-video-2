@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "title": "Seedance 2.5 Flash: Specs, Pricing & How to Try It",
+    "description": "Explore Seedance 2.5 Flash for 4–30 second AI videos with audio. Compare it with Seedance 2.5, check 480p and 720p pricing, and try starter prompts."
+  },
+  "page": {
+    "title": "Seedance 2.5 Flash",
+    "show_sections": [
+      "hero",
+      "introduce",
+      "benefits",
+      "features",
+      "comparison",
+      "workflow",
+      "prompts",
+      "faq",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Seedance 2.5 Flash",
+        "description": "Explore more takes before you commit to one. ByteDance’s faster Seedance 2.5 variant generates 4–30 second videos at 480p or 720p, with synchronized audio and support for image, video, and audio references.",
+        "buttons": [
+          {
+            "title": "Open the Seedance 2.0 Generator",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
+          },
+          {
+            "title": "Compare with Seedance 2.5",
+            "url": "#comparison",
+            "variant": "outline"
+          }
+        ],
+        "tip": "Flash runs on supported providers. The Seadance Video generator currently offers Seedance 2.0.",
+        "show_avatars": false,
+        "show_award": false,
+        "background_image": {
+          "src": "https://picsum.photos/seed/seedance-2-5-flash-bg/1600/900",
+          "alt": ""
+        }
+      },
+      "introduce": {
+        "block": "features-list",
+        "id": "introduce",
+        "title": "What is Seedance 2.5 Flash?",
+        "description": "Seedance 2.5 Flash is a faster variant of ByteDance’s AI video model. Use it to audition camera moves, motion, and sound before choosing which version of a scene to keep.",
+        "image": {
+          "src": "https://picsum.photos/seed/seedance-2-5-flash-introduce/1200/800",
+          "alt": "Illustrative placeholder"
+        },
+        "items": [
+          {
+            "title": "Commercial concepts",
+            "description": "Test how a product enters the frame before committing to a shot list.",
+            "icon": "Clapperboard"
+          },
+          {
+            "title": "Social clips",
+            "description": "Check whether the subject and action read clearly in a vertical crop.",
+            "icon": "Smartphone"
+          },
+          {
+            "title": "Storyboards",
+            "description": "Turn a key frame into a motion study to review with collaborators.",
+            "icon": "LayoutGrid"
+          },
+          {
+            "title": "Sound direction",
+            "description": "Compare the feel of the same scene with different ambience or effects.",
+            "icon": "AudioLines"
+          }
+        ],
+        "className": "bg-muted/40"
+      },
+      "benefits": {
+        "block": "features-accordion",
+        "id": "benefits",
+        "title": "Where Flash fits in your workflow",
+        "description": "Use short runs to answer one creative question at a time.",
+        "items": [
+          {
+            "title": "Compare alternate takes",
+            "description": "Keep the subject and framing fixed while testing different camera movements. Review the takes side by side to choose the one that supports the story.",
+            "icon": "Layers",
+            "image": {
+              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-10/800/600",
+              "alt": "Illustrative placeholder"
+            }
+          },
+          {
+            "title": "Check motion before spending more",
+            "description": "Review timing and composition in a short 480p pass. Move the chosen direction to a 720p run when the delivery calls for it.",
+            "icon": "Timer",
+            "image": {
+              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-11/800/600",
+              "alt": "Illustrative placeholder"
+            }
+          },
+          {
+            "title": "Review picture and sound together",
+            "description": "Check whether footsteps, dialogue, or an impact land at the right moment while the scene is still easy to revise.",
+            "icon": "AudioLines",
+            "image": {
+              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-12/800/600",
+              "alt": "Illustrative placeholder"
+            }
+          }
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "What can Seedance 2.5 Flash do?",
+        "items": [
+          {
+            "title": "Text to video",
+            "description": "Turn a shot description into a 4–30 second clip. Describe the subject, action, camera movement, and sound in the order they happen.",
+            "icon": "Clapperboard"
+          },
+          {
+            "title": "Image to video",
+            "description": "Animate a still as the opening frame, or supply a second image to guide the ending. Prepare the first frame in the aspect ratio you want to deliver.",
+            "icon": "Images"
+          },
+          {
+            "title": "Image, video, and audio references",
+            "description": "ModelArk accepts up to 10 images, 5 video clips, and 5 audio clips in reference mode. Give each asset one job, such as product appearance, camera motion, or ambience.",
+            "icon": "Layers"
+          },
+          {
+            "title": "Synchronized audio",
+            "description": "Generate dialogue, ambience, or sound effects alongside the picture. Spell out when a sound starts and what action it should follow.",
+            "icon": "AudioLines"
+          },
+          {
+            "title": "Video editing and extension",
+            "description": "Supply a source clip and describe what to change or what should happen before or after it. For edits, name the details you want to preserve.",
+            "icon": "Scissors"
+          },
+          {
+            "title": "480p and 720p output",
+            "description": "Use 480p to review framing and movement, then run the strongest direction at 720p when you need more detail. ModelArk lists Flash output at 24 fps.",
+            "icon": "MonitorPlay"
+          }
+        ]
+      },
+      "comparison": {
+        "block": "comparison-table",
+        "id": "comparison",
+        "title": "Seedance 2.5 Flash vs Seedance 2.5",
+        "description": "Both models can generate a 30-second clip. Choose based on your delivery resolution, reference needs, and the cost of each attempt.",
+        "headers": [
+          "ModelArk specifications",
+          "Seedance 2.5 Flash",
+          "Standard Seedance 2.5"
+        ],
+        "rows": [
+          {
+            "feature": "Clip duration",
+            "values": ["4–30 seconds", "4–30 seconds"]
+          },
+          {
+            "feature": "Output resolution",
+            "values": ["480p, 720p", "480p, 720p, 1080p, 4K"]
+          },
+          {
+            "feature": "Reference limits",
+            "values": [
+              "10 images, 5 videos, 5 audio clips",
+              "30 images, 10 videos, 10 audio clips"
+            ]
+          },
+          {
+            "feature": "5-second 720p clip",
+            "subtext": "Estimated USD price, 16:9, without an input video",
+            "values": ["$0.76", "$1.156"]
+          },
+          {
+            "feature": "Best fit",
+            "values": [
+              "Test alternate takes or deliver at up to 720p",
+              "Deliver at higher resolution or use more references"
+            ]
+          }
+        ]
+      },
+      "workflow": {
+        "block": "features-step",
+        "id": "workflow",
+        "title": "How to use Seedance 2.5 Flash",
+        "columns": 3,
+        "items": [
+          {
+            "title": "Choose your starting point",
+            "description": "Open Flash on a supported platform. Start with text for a new scene, a first frame for a fixed opening, or references to guide a subject’s look or movement.",
+            "icon": "SlidersHorizontal"
+          },
+          {
+            "title": "Run a short test",
+            "description": "Begin with 5 seconds and one main action. Check framing, object details, and audio timing before spending on a longer clip.",
+            "icon": "Play"
+          },
+          {
+            "title": "Change one direction at a time",
+            "description": "Keep the same input and vary one detail, such as the camera move or the timing of a reveal. Compare the takes before building a longer shot.",
+            "icon": "RefreshCw"
+          }
+        ]
+      },
+      "prompts": {
+        "block": "features",
+        "id": "prompts",
+        "title": "Seedance 2.5 Flash prompts to try",
+        "description": "Start with one of these prompts and adjust a single detail between takes.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "Text to video · 8-second café scene",
+            "description": "0–3s, a locked close-up of a blue espresso cup on a café counter. 3–6s, a barista slides it into a patch of morning light. 6–8s, hold on the cup as steam curls upward. Time a soft ceramic scrape to the slide, with quiet room tone throughout.",
+            "icon": "Coffee"
+          },
+          {
+            "title": "Image to video · 6-second product reveal",
+            "description": "Use a product photo as the first frame. Slowly move the camera from left to right past the bottle. Keep the label facing the camera and preserve its lettering, cap, and silhouette. Hold the final composition for the last second.",
+            "icon": "Image"
+          },
+          {
+            "title": "Reference to video · 10-second motion study",
+            "description": "Use the reference image for the red raincoat and the reference video for the camera path. Follow the walker from behind through a quiet arcade. Keep the coat’s color and shape consistent as the camera passes each column.",
+            "icon": "Film"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Seedance 2.5 Flash FAQ",
+        "items": [
+          {
+            "question": "When did Seedance 2.5 Flash come out?",
+            "answer": "BytePlus ModelArk listed Seedance 2.5 Flash as a new release in its November 15, 2026 update. Vercel AI Gateway announced availability on November 16."
+          },
+          {
+            "question": "Can Seedance 2.5 Flash generate 30-second videos at 1080p?",
+            "answer": "Flash generates clips up to 30 seconds at 480p or 720p. For 1080p, choose standard Seedance 2.5 on a provider that offers that resolution."
+          },
+          {
+            "question": "How much does Seedance 2.5 Flash cost?",
+            "answer": "BytePlus ModelArk estimates $0.34 at 480p and $0.76 at 720p for a 5-second, 16:9 clip without video input. The total depends on the provider, duration, resolution, aspect ratio, and any input video. Check your provider’s quote before running a batch."
+          },
+          {
+            "question": "What is the Seedance 2.5 Flash API model ID?",
+            "answer": "BytePlus ModelArk uses dreamina-seedance-2-5-flash-261115. Vercel AI Gateway uses bytedance/seedance-2.5-flash. Use the ID shown in your provider’s documentation."
+          },
+          {
+            "question": "When should I choose Flash or Seedance 2.5 Draft mode?",
+            "answer": "Choose Flash when you want several independent video takes. Choose Draft mode on standard Seedance 2.5 when you want to review a 480p preview and use that draft to create a final render."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Create a video or check Flash pricing",
+        "description": "Try a prompt in our Seedance 2.0 generator, or check BytePlus ModelArk for current Flash API rates.",
+        "buttons": [
+          {
+            "title": "Open the Seedance 2.0 Generator",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
+          },
+          {
+            "title": "See ModelArk pricing",
+            "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing#dreamina-seedance-2-5-price-examples",
+            "target": "_blank",
+            "variant": "outline"
+          },
+          {
+            "title": "Explore standard Seedance 2.5",
+            "url": "/seedance-2-5",
+            "variant": "outline"
+          }
+        ]
+      }
+    }
+  }
+}

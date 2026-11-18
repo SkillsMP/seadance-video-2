@@ -80,4 +80,5 @@ export const localeMessagesPaths = [
   'pages/compare/seedance-vs-veo',
   'pages/use-cases/seedance-ugc-video',
   'pages/hotel-lobby-ai',
+  'pages/seedance-2-5-flash',
 ];
