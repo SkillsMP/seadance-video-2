@@ -338,9 +338,9 @@
             "url": "/prompts/seedance-2-0"
           },
           {
-            "title": "Video-to-Video Guide",
+            "title": "Reference & Video-to-Video Guide",
             "description": "Understand reference-video workflows and their limitations.",
-            "url": "/seedance/video-to-video"
+            "url": "/seedance-2-5/reference-to-video"
           },
           {
             "title": "Plans & Credits",

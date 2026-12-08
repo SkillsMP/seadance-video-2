@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedance Examples: AI Video Showcase & Prompt Ideas",
-    "description": "Browse Seedance 2.0 and 2.5 example ideas, cinematic prompts, product concepts, social videos, and practical ways to evaluate an AI video result."
+    "title": "Seedance Examples: AI Video Showcase, UGC Ads & Prompt Ideas",
+    "description": "Browse Seedance 2.0 and 2.5 example ideas, cinematic prompts, product concepts, UGC social ads, and practical ways to evaluate an AI video result."
   },
   "page": {
     "title": "Seedance Examples",
@@ -182,6 +182,14 @@
           {
             "question": "Can Seedance create demo videos for an app?",
             "answer": "It can be evaluated for app concepts or product demonstrations, but use authorized UI, logos, people, and music and verify the final result before publishing."
+          },
+          {
+            "question": "Can Seedance make UGC product ads for ecommerce and social media?",
+            "answer": "Yes—Seedance 2.0 and 2.5 can be evaluated for 9:16 creator-style hooks, product demos, and social ad concepts where the chosen provider exposes the needed input workflows. Verify packaging accuracy, readable captions, music licenses, likeness permissions, and commercial plan terms before running paid ads."
+          },
+          {
+            "question": "How do I keep a consistent creator or product across UGC variants?",
+            "answer": "Use authorized identity or product anchors, keep wardrobe, framing, and lighting stable, and change only one hook, proof shot, or call to action per variant so performance differences stay clear and visual drift stays minimal."
           }
         ]
       },

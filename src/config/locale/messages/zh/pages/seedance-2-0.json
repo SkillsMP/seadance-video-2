@@ -338,9 +338,9 @@
             "url": "/prompts/seedance-2-0"
           },
           {
-            "title": "视频转视频指南",
+            "title": "参考视频与视频转视频指南",
             "description": "理解参考视频工作流及其限制。",
-            "url": "/seedance/video-to-video"
+            "url": "/seedance-2-5/reference-to-video"
           },
           {
             "title": "套餐与积分",

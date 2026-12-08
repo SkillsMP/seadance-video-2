@@ -139,6 +139,22 @@ const nextConfig = {
         destination: '/blog/seedance-2-5-1080p-guide',
         permanent: true,
       },
+      // P2 SEO low-performing orphan page consolidations (301)
+      {
+        source: '/seedance/video-to-video',
+        destination: '/seedance-2-5/reference-to-video',
+        permanent: true,
+      },
+      {
+        source: '/use-cases/seedance-ugc-video',
+        destination: '/seedance-examples',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-5-long-video-extension-guide',
+        destination: '/how-to-use-seedance',
+        permanent: true,
+      },
     ];
   },
   async headers() {

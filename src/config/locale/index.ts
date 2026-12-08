@@ -73,14 +73,15 @@ export const localeMessagesPaths = [
   // 'pages/seedance/platforms',
   'pages/seedance/troubleshooting',
   // 'pages/seedance/versions',
-  'pages/seedance/video-to-video',
+  // 页面冷藏（P2 合并至对应主承接页）：恢复时取消注释
+  // 'pages/seedance/video-to-video',
   'pages/seedance/watermark-copyright',
   'pages/what-is-seedance',
   'pages/compare',
   'pages/compare/seedance-vs-kling',
   'pages/compare/seedance-vs-minimax-h3',
   'pages/compare/seedance-vs-veo',
-  'pages/use-cases/seedance-ugc-video',
+  // 'pages/use-cases/seedance-ugc-video',
   'pages/hotel-lobby-ai',
   'pages/seedance-2-5-flash',
 ];
