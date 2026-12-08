@@ -198,7 +198,7 @@
         "title": "How to Run Controlled AI Video Benchmarks",
         "description": "Avoid subjective impression testing. Use a standardized, 4-tier evaluation pipeline before choosing a foundation model for production.",
         "image": {
-          "src": "https://picsum.photos/seed/compare-intro-deep/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "AI Video Benchmark Workflow"
         },
         "buttons": [
@@ -254,7 +254,7 @@
             "description": "Examine camera trajectory control, multi-subject motion physics, UGC vertical ad performance, and token unit costs between ByteDance and Kuaishou.",
             "icon": "GitCompare",
             "image": {
-              "src": "https://picsum.photos/seed/compare-benefit-kling/1200/800",
+              "src": "/imgs/examples/video/web-acrobat.jpg",
               "alt": "Seedance vs Kling"
             }
           },
@@ -263,7 +263,7 @@
             "description": "Compare MiniMax’s industry-leading prompt fidelity and facial micro-expressions against Seedance’s 30s long-form multimodal extensions.",
             "icon": "GitCompareArrows",
             "image": {
-              "src": "https://picsum.photos/seed/compare-benefit-minimax/1200/800",
+              "src": "/imgs/examples/video/glacier-titan.jpg",
               "alt": "Seedance vs MiniMax H3"
             }
           },
@@ -272,7 +272,7 @@
             "description": "Benchmark Hollywood cinematic grammar, 4K rendering capabilities, and Vertex AI enterprise workflows against agile creator tools.",
             "icon": "GitCompare",
             "image": {
-              "src": "https://picsum.photos/seed/compare-benefit-veo/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Seedance vs Veo"
             }
           },
@@ -281,7 +281,7 @@
             "description": "Detailed version audit detailing what changed from 2.0 Standard/Fast to 2.5: 30s single-pass, 3D blockout references, and timestamped editing.",
             "icon": "Rocket",
             "image": {
-              "src": "https://picsum.photos/seed/compare-benefit-25vs20/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Seedance 2.5 vs 2.0"
             }
           }

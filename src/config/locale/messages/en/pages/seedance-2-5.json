@@ -33,8 +33,8 @@
         "title": "What Seedance 2.5 adds",
         "description": "The official ByteDance Seedance 2.5 announcement describes a model built around 30-second storytelling, richer reference inputs, and more precise video editing.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-intro/1200/800",
-          "alt": "Seedance 2.5 workflow"
+          "src": "/imgs/examples/video/glacier-titan.jpg",
+          "alt": "Sunlit alpine glacier ridge framed with sweeping aerial motion"
         },
         "buttons": [
           {
@@ -108,7 +108,7 @@
           }
         ],
         "cta_title": "Choose your next step",
-        "cta_description": "Read the Seedance 2.5 API guide, or create with the Seedance 2.0 models currently available on this site.",
+        "cta_description": "Compare the faster Seedance 2.5 Flash tier for rapid iteration, or create with the Seedance 2.0 models currently available on this site.",
         "buttons": [
           {
             "title": "Use Seedance 2.0 Today",
@@ -116,8 +116,8 @@
             "variant": "default"
           },
           {
-            "title": "Explore Seedance 2.5 API",
-            "url": "/seedance-api",
+            "title": "Explore Seedance 2.5 Flash",
+            "url": "/seedance-2-5-flash",
             "variant": "outline"
           }
         ]
@@ -187,6 +187,10 @@
           {
             "question": "Are “seadance 2.5” and “seeddance 2.5” different models?",
             "answer": "They are common search spelling variants. The official model name is Seedance 2.5; use the correctly spelled name when checking documentation or creating a request."
+          },
+          {
+            "question": "What is Seedance 2.5 Flash compared to standard Seedance 2.5?",
+            "answer": "Seedance 2.5 Flash is ByteDance’s faster, lower-cost 2.5 variant designed for 4–30 second drafts at 480p or 720p with synchronized audio and multimodal references. See the dedicated Seedance 2.5 Flash page for tier comparisons and starter prompts."
           }
         ]
       },

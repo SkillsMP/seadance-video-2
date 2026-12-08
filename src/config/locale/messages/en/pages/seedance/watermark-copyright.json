@@ -33,7 +33,7 @@
         "title": "Separate watermark, copyright, and ownership",
         "description": "A watermark is a delivery setting; copyright is a rights question; commercial use is a contract and policy question. Solving one does not solve the others.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-watermark-copyright-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance Watermark, Copyright & Commercial Use workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Use an export option that the provider explicitly grants or publish the marked file. Do not scrape, crop, or obscure a watermark against the terms.",
             "icon": "Ban",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-watermark-copyright-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "“Remove Seedance watermark”"
             }
           },
@@ -93,7 +93,7 @@
             "description": "A prompt mentioning a protected character does not grant permission to use it in a commercial video.",
             "icon": "Copyright",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-watermark-copyright-benefit-2/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Copyrighted characters"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Generated or referenced audio can have separate composition, recording, voice, and platform licensing requirements.",
             "icon": "Music2",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-watermark-copyright-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_3.jpg",
               "alt": "Music and voices"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Confirm the plan, provider, territory, client contract, source rights, and applicable law before using the output for paid work.",
             "icon": "BriefcaseBusiness",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-watermark-copyright-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Commercial use"
             }
           }

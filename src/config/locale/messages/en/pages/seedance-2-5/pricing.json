@@ -33,7 +33,7 @@
         "title": "How to compare Seedance 2.5 price",
         "description": "A “cheap” result can hide a shorter duration, lower resolution, slower queue, input-video surcharge, subscription requirement, or promotional window. Compare like for like.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-pricing-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance 2.5 Pricing workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Some surfaces may offer a trial, preview, or promotional credits. Confirm the eligibility and what happens after the credits end.",
             "icon": "Sparkles",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-pricing-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Free to try"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Unlimited often means a plan with fair-use, queue, duration, resolution, or concurrency conditions—not infinite unrestricted renders.",
             "icon": "Infinity",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-pricing-benefit-2/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Unlimited wording"
             }
           },
@@ -102,7 +102,7 @@
             "description": "API billing may depend on output seconds, resolution, input video duration, or tokens. Use the provider calculator for the request you intend to run.",
             "icon": "Calculator",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-pricing-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "API cost"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Seadance Video’s current browser generator uses its own account and credit flow. See the site pricing page before submitting a task.",
             "icon": "Coins",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-pricing-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Site credits"
             }
           }

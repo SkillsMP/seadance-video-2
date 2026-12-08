@@ -33,7 +33,7 @@
         "title": "A practical Seedance workflow",
         "description": "The fastest way to learn how to use Seedance is to separate creative decisions from generation settings. Start with one clear shot, then iterate with evidence from the preview.",
         "image": {
-          "src": "https://picsum.photos/seed/how-to-use-seedance-intro/1200/800",
+          "src": "/imgs/examples/video/paper-dragon.jpg",
           "alt": "How to Use Seedance workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Use text-to-video when the scene is easier to direct in language than to anchor with an existing asset. Include timing and camera language.",
             "icon": "FileText",
             "image": {
-              "src": "https://picsum.photos/seed/how-to-use-seedance-benefit-1/1200/800",
+              "src": "/imgs/examples/video/glacier-titan.jpg",
               "alt": "Prompt-first generation"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Use image-to-video when the first frame, product appearance, or character identity matters more than starting from a blank canvas.",
             "icon": "ImagePlay",
             "image": {
-              "src": "https://picsum.photos/seed/how-to-use-seedance-benefit-2/1200/800",
+              "src": "/imgs/seadance/showcase_3.jpg",
               "alt": "Reference-guided generation"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Use a reference clip when motion or blocking is the starting point. Confirm that the selected model and provider support video input.",
             "icon": "RefreshCw",
             "image": {
-              "src": "https://picsum.photos/seed/how-to-use-seedance-benefit-3/1200/800",
+              "src": "/imgs/examples/video/web-acrobat.jpg",
               "alt": "Video-to-video iteration"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Review the estimated credit cost and choose a short draft before spending on a longer or higher-resolution output.",
             "icon": "ReceiptText",
             "image": {
-              "src": "https://picsum.photos/seed/how-to-use-seedance-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Credit-aware iteration"
             }
           }

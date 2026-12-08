@@ -33,7 +33,7 @@
         "title": "Start with the official access surfaces",
         "description": "“Where can I use Seedance 2.5?” has different answers for consumers, developers, and teams. Map the use case to a verified platform before buying credits.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-platforms-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance 2.5 Platforms & Providers workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Look for the exact version and tier, not just a generic “Seedance” badge.",
             "icon": "Tag",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-platforms-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Model label"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Check whether text, first frame, first/last frame, reference video, audio, or editing is supported.",
             "icon": "SlidersHorizontal",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-platforms-benefit-2/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Input modes"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Confirm duration, resolution, aspect ratio, audio, watermark, and queue behavior.",
             "icon": "MonitorUp",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-platforms-benefit-3/1200/800",
+              "src": "/imgs/examples/video/glacier-titan.jpg",
               "alt": "Output controls"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Read the platform plan and model terms for client work, likeness, copyrighted material, and retention.",
             "icon": "Scale",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-platforms-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Commercial terms"
             }
           }

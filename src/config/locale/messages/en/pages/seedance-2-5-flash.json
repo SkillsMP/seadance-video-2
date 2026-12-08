@@ -37,7 +37,7 @@
         "show_avatars": false,
         "show_award": false,
         "background_image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-flash-bg/1600/900",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": ""
         }
       },
@@ -47,8 +47,8 @@
         "title": "What is Seedance 2.5 Flash?",
         "description": "Seedance 2.5 Flash is a faster variant of ByteDance’s AI video model. Use it to audition camera moves, motion, and sound before choosing which version of a scene to keep.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-flash-introduce/1200/800",
-          "alt": "Illustrative placeholder"
+          "src": "/imgs/examples/video/web-acrobat.jpg",
+          "alt": "Aerial shot of a costumed acrobat soaring between city skyscrapers"
         },
         "items": [
           {
@@ -85,8 +85,8 @@
             "description": "Keep the subject and framing fixed while testing different camera movements. Review the takes side by side to choose the one that supports the story.",
             "icon": "Layers",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-10/800/600",
-              "alt": "Illustrative placeholder"
+              "src": "/imgs/examples/video/glacier-titan.jpg",
+              "alt": "Sunlit snowy mountain ridge and glacier valley with sweeping motion blur"
             }
           },
           {
@@ -94,8 +94,8 @@
             "description": "Review timing and composition in a short 480p pass. Move the chosen direction to a 720p run when the delivery calls for it.",
             "icon": "Timer",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-11/800/600",
-              "alt": "Illustrative placeholder"
+              "src": "/imgs/examples/video/paper-dragon.jpg",
+              "alt": "Red papercraft dragon standing inside a miniature pop-up forest scene"
             }
           },
           {
@@ -103,8 +103,8 @@
             "description": "Check whether footsteps, dialogue, or an impact land at the right moment while the scene is still easy to revise.",
             "icon": "AudioLines",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-flash-item-12/800/600",
-              "alt": "Illustrative placeholder"
+              "src": "/imgs/seadance/showcase_4.jpg",
+              "alt": "Colorful liquid droplets and translucent bubbles floating across layered waves"
             }
           }
         ]
@@ -158,11 +158,17 @@
         "rows": [
           {
             "feature": "Clip duration",
-            "values": ["4–30 seconds", "4–30 seconds"]
+            "values": [
+              "4–30 seconds",
+              "4–30 seconds"
+            ]
           },
           {
             "feature": "Output resolution",
-            "values": ["480p, 720p", "480p, 720p, 1080p, 4K"]
+            "values": [
+              "480p, 720p",
+              "480p, 720p, 1080p, 4K"
+            ]
           },
           {
             "feature": "Reference limits",
@@ -174,7 +180,10 @@
           {
             "feature": "5-second 720p clip",
             "subtext": "Estimated USD price, 16:9, without an input video",
-            "values": ["$0.76", "$1.156"]
+            "values": [
+              "$0.76",
+              "$1.156"
+            ]
           },
           {
             "feature": "Best fit",

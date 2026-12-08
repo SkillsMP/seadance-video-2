@@ -34,7 +34,7 @@
         "title": "What a Seedance API integration includes",
         "description": "Generic searches for Seedance API, Seedance 2.0 API, Seedance 2 API, and Seedance 2.5 documentation often mix official ModelArk endpoints with third-party wrappers. Start from the provider contract.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-api-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance API workflow"
         },
         "buttons": [
@@ -86,7 +86,7 @@
             "description": "Send a shot brief with subject, action, camera, lighting, timing, audio direction, and constraints.",
             "icon": "TextCursorInput",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-api-benefit-1/1200/800",
+              "src": "/imgs/examples/video/glacier-titan.jpg",
               "alt": "Text-to-video"
             }
           },
@@ -95,7 +95,7 @@
             "description": "Use a first frame or image reference to anchor composition, product appearance, or character identity.",
             "icon": "ImagePlay",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-api-benefit-2/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Image-to-video"
             }
           },
@@ -104,7 +104,7 @@
             "description": "Pass a source clip and clearly state which motion, background, camera, or subject attributes should change.",
             "icon": "Film",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-api-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Reference and edit video"
             }
           },
@@ -113,7 +113,7 @@
             "description": "Track queue time, status, retries, provider errors, output URLs, retention windows, and moderation outcomes.",
             "icon": "Activity",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-api-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Production monitoring"
             }
           }

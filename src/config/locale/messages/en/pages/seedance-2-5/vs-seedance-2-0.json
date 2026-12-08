@@ -174,7 +174,7 @@
         "title": "Key Enhancements in Seedance 2.5",
         "description": "A detailed review of the four major technical breakthroughs introduced in ByteDance Seed's 2.5 architecture.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-25-enhancements/1200/800",
+          "src": "/imgs/examples/video/paper-dragon.jpg",
           "alt": "Seedance 2.5 Architectural Advancements"
         },
         "buttons": [

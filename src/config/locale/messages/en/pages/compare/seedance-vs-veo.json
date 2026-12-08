@@ -160,7 +160,7 @@
         "title": "Architectural Differences Explained",
         "description": "How the underlying design philosophies of Google DeepMind and ByteDance Seed shape video generation outputs.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-vs-veo-arch/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance vs Veo Architecture"
         },
         "buttons": [

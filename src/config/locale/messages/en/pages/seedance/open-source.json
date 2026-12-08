@@ -33,7 +33,7 @@
         "title": "Open source is a specific claim",
         "description": "A model can have public demos, an API, sample prompts, or community tooling without releasing official weights under an open-source license.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-open-source-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Is Seedance Open Source? workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Confirm whether the repository is owned or linked by ByteDance Seed, a named provider, or an unaffiliated account.",
             "icon": "UserCheck",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-open-source-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Check the publisher"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Read redistribution, commercial use, model-output, dataset, and modification terms.",
             "icon": "FileKey",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-open-source-benefit-2/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Check the license"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Distinguish model weights from a prompt tool, UI workflow, API client, demo video, or checkpoint for another model.",
             "icon": "FileSearch",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-open-source-benefit-3/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Check the artifact"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Avoid unknown binaries, credential requests, unverified downloads, and instructions that claim to bypass moderation or rights controls.",
             "icon": "ShieldAlert",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-open-source-benefit-4/1200/800",
+              "src": "/imgs/examples/video/glacier-titan.jpg",
               "alt": "Check the risk"
             }
           }

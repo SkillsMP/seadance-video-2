@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "What Is Seedance? ByteDance AI Video Model Explained",
-    "description": "Learn what Seedance is, who created it, how ByteDance Seedance versions differ, where to access them, and how Seedance compares with related AI models."
+    "title": "What Is Seedance? ByteDance AI Video Models (1.5 Pro, 2.0, 2.5 & Flash)",
+    "description": "Understand what Seedance is, how ByteDance Seed’s 1.5 Pro, 2.0, 2.5, and 2.5 Flash video models differ, where each version runs, and how to test Seedance 2.0 online."
   },
   "page": {
     "title": "What Is Seedance?",
@@ -9,65 +9,65 @@
       "hero": {
         "id": "hero",
         "title": "What Is Seedance?",
-        "description": "Seedance is ByteDance’s family of generative video models for text, image, audio, and video-guided creation. This guide explains the company, versions, access, and practical use.",
+        "description": "Seedance is ByteDance Seed’s generative AI video model family, built to turn text prompts, reference images, source clips, and audio cues into coherent video shots. Rather than a single standalone app, Seedance spans multiple versions—including 1.5 Pro, 2.0, 2.5, and 2.5 Flash—delivered across official surfaces, APIs, and third-party workspaces such as Seadance Video.",
         "buttons": [
           {
-            "title": "Explore Seedance 2.5",
-            "url": "/seedance-2-5",
-            "icon": "Sparkles"
+            "title": "Try Seedance 2.0 Online",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
           },
           {
-            "title": "Create with Seedance 2.0",
-            "url": "/seedance-2-0#generator",
-            "icon": "Video",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
+            "icon": "Sparkles",
             "variant": "outline"
           }
         ],
-        "tip": "Availability, pricing, and supported settings can vary by provider, region, and plan.",
+        "tip": "Seadance Video is an independent workspace currently wired to Seedance 2.0 workflows. Seedance 2.5 and 2.5 Flash availability depends on supported official and API providers.",
         "show_avatars": false,
         "show_award": false
       },
       "introduce": {
         "block": "features-list",
         "id": "introduce",
-        "title": "Seedance in plain language",
-        "description": "The Seedance company behind this model family is ByteDance Seed, which generates and edits video from prompts and reference material. The name is often confused with Seedream, which is focused on image generation.",
+        "title": "Seedance explained without the naming confusion",
+        "description": "Most first-time searches mix up the research team, model generations, consumer apps, and ByteDance’s separate image model. Separating those four layers makes it immediately clear what Seedance can do today and where to access each release.",
         "image": {
-          "src": "https://picsum.photos/seed/what-is-seedance-intro/1200/800",
-          "alt": "What Is Seedance? workflow"
+          "src": "/imgs/examples/video/glacier-titan.jpg",
+          "alt": "Sunlit snowy mountain ridge and glacier valley in a wide cinematic frame"
         },
         "buttons": [
           {
-            "title": "Explore Seedance 2.5",
-            "url": "/seedance-2-5",
-            "icon": "Sparkles"
+            "title": "Try Seedance 2.0 Online",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
           },
           {
-            "title": "Create with Seedance 2.0",
-            "url": "/seedance-2-0#generator",
-            "icon": "Video",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
+            "icon": "Sparkles",
             "variant": "outline"
           }
         ],
         "items": [
           {
-            "title": "Created by ByteDance Seed",
-            "description": "The official Seed team publishes the model announcements, capability pages, and release materials.",
+            "title": "Built by ByteDance Seed",
+            "description": "ByteDance’s Seed research organization develops the underlying Seedance video architectures and publishes official model specifications and release notes.",
             "icon": "Building2"
           },
           {
-            "title": "A video model family",
-            "description": "Seedance versions support different combinations of text-to-video, image-to-video, reference, editing, audio, and duration controls.",
+            "title": "Multi-generation video lineup",
+            "description": "The family progresses from 1.0 and 1.5 Pro to 2.0 (Standard, Fast, Mini) and the newer 2.5 / 2.5 Flash line, expanding duration, reference slots, and audio sync.",
             "icon": "Film"
           },
           {
-            "title": "Hosted access",
-            "description": "People generally use a consumer product or a provider API. Availability and limits are not identical across surfaces.",
+            "title": "Multiple access surfaces",
+            "description": "Users reach Seedance through official consumer platforms (such as Jimeng AI or Doubao), cloud APIs (BytePlus ModelArk), or independent web tools like Seadance Video.",
             "icon": "Cloud"
           },
           {
-            "title": "Not one fixed app",
-            "description": "“Seedance official website” searches can point to model information, a consumer platform, or an API console. Verify the operator before sharing credentials.",
+            "title": "Distinct from Seedream",
+            "description": "Seedance is dedicated to generative video with motion and audio timing; Seedream is ByteDance Seed’s sibling model family for still image synthesis.",
             "icon": "ShieldCheck"
           }
         ],
@@ -76,80 +76,80 @@
       "benefits": {
         "block": "features-accordion",
         "id": "benefits",
-        "title": "The Seedance concepts people search for",
-        "description": "These definitions align common questions such as who owns Seedance, what Seedance 2.0 is, and what changed in 2.5.",
+        "title": "How the Seedance model family breaks down",
+        "description": "Each Seedance release targets a specific balance of speed, duration, reference control, and deployment availability.",
         "items": [
           {
-            "title": "Seedance 1.0 and 1.5 Pro",
-            "description": "Earlier versions established the model family and remain relevant for release history and comparison searches.",
+            "title": "Seedance 1.0 and 1.5 Pro (Foundation era)",
+            "description": "The first generations introduced core text-to-video and image-to-video synthesis with multi-shot motion. They remain useful reference points when reading older benchmarks or tracking ByteDance’s release timeline.",
             "icon": "History",
             "image": {
-              "src": "https://picsum.photos/seed/what-is-seedance-benefit-1/1200/800",
-              "alt": "Seedance 1.0 and 1.5 Pro"
+              "src": "/imgs/seadance/showcase_2.jpg",
+              "alt": "Misty mountain valley and still forest river at dusk"
             }
           },
           {
-            "title": "Seedance 2.0",
-            "description": "The current browser generator on this site uses Seedance 2.0 workflows, including supported text, image, and video inputs.",
+            "title": "Seedance 2.0 (Standard, Fast, and Mini)",
+            "description": "Seedance 2.0 broadened multimodal creation across text, image, and reference-video inputs while offering speed and cost tiers. It powers the live browser generator on Seadance Video today.",
             "icon": "Video",
             "image": {
-              "src": "https://picsum.photos/seed/what-is-seedance-benefit-2/1200/800",
-              "alt": "Seedance 2.0"
+              "src": "/imgs/examples/video/paper-dragon.jpg",
+              "alt": "Red papercraft dragon in a sunlit miniature paper forest"
             }
           },
           {
-            "title": "Seedance 2.5",
-            "description": "The newer model emphasizes 30-second storytelling, richer references, and editing capabilities through supported platforms and APIs.",
+            "title": "Seedance 2.5 and 2.5 Flash",
+            "description": "Announced in 2026, Seedance 2.5 focuses on up to 30-second single-pass storytelling, deeper image/video/audio reference control, and targeted edits, while 2.5 Flash offers a faster 480p/720p tier for rapid take auditioning.",
             "icon": "Rocket",
             "image": {
-              "src": "https://picsum.photos/seed/what-is-seedance-benefit-3/1200/800",
-              "alt": "Seedance 2.5"
+              "src": "/imgs/seadance/showcase_4.jpg",
+              "alt": "Colorful translucent droplets and bubbles floating across layered liquid waves"
             }
           },
           {
-            "title": "Seedance vs Seedream",
-            "description": "Seedance is for video creation; Seedream is a related but distinct image-generation model family. Do not treat the names as interchangeable.",
+            "title": "Seedance vs. Seedream (Video vs. Image)",
+            "description": "Many teams pair both ByteDance Seed families in one pipeline: generate key frames, character sheets, or product stills with an image model like Seedream, then animate and direct motion in Seedance.",
             "icon": "GitCompare",
             "image": {
-              "src": "https://picsum.photos/seed/what-is-seedance-benefit-4/1200/800",
-              "alt": "Seedance vs Seedream"
+              "src": "/imgs/seadance/showcase_1.jpg",
+              "alt": "Two translucent polyhedral dice resting on a sunlit wooden table"
             }
           }
         ]
       },
       "features": {
         "id": "features",
-        "title": "What to check when researching Seedance",
-        "description": "A reliable answer separates the model owner, product surface, version, provider terms, and current capabilities.",
+        "title": "How to evaluate Seedance before starting a project",
+        "description": "Because capabilities, billing, and moderation vary by version and host, use these six checks before building a production workflow.",
         "items": [
           {
-            "title": "Official source",
-            "description": "Start with the ByteDance Seed model or announcement page for release-level facts.",
-            "icon": "BookOpen"
-          },
-          {
-            "title": "Exact version",
-            "description": "Record whether a page refers to Seedance 1.5 Pro, 2.0, 2.0 Fast, Mini, or 2.5.",
+            "title": "1. Verify the exact model tier",
+            "description": "Confirm whether an interface runs Seedance 1.5 Pro, 2.0 Fast/Standard/Mini, 2.5, or 2.5 Flash—headline 2.5 demos do not apply to older endpoints.",
             "icon": "Tag"
           },
           {
-            "title": "Access surface",
-            "description": "Check the consumer app, ModelArk API, or third-party platform where the feature is actually offered.",
+            "title": "2. Separate official docs from hosts",
+            "description": "ByteDance Seed announcements describe research and flagship capabilities, whereas regional apps, ModelArk APIs, and third-party studios set their own limits.",
             "icon": "Globe2"
           },
           {
-            "title": "Input and output",
-            "description": "Confirm text, image, video, audio, duration, resolution, editing, and reference limits.",
+            "title": "3. Match inputs to your shot goal",
+            "description": "Use text-to-video for open concepts, image-to-video to anchor product or character look, and reference-video workflows when blocking or motion must stay locked.",
             "icon": "SlidersHorizontal"
           },
           {
-            "title": "Rights and moderation",
-            "description": "Read the provider rules for real people, copyrighted characters, music, logos, and commercial work.",
+            "title": "4. Test on a short draft first",
+            "description": "Run a brief Seedance 2.0 or Flash pass to verify framing, subject continuity, and audio pacing before committing credits to long or high-resolution renders.",
+            "icon": "BookOpen"
+          },
+          {
+            "title": "5. Check licensing and likeness rules",
+            "description": "Hosted video models enforce strict policies on identifiable people, copyrighted IP, logos, and commercial usage. Clear source permissions before uploading.",
             "icon": "Scale"
           },
           {
-            "title": "Current date",
-            "description": "Launch pages and screenshots age quickly. Record when the capability was verified.",
+            "title": "6. Track model updates by date",
+            "description": "Pricing tables, duration caps, and regional rollouts evolve frequently. Note the verification date and provider endpoint alongside every test prompt.",
             "icon": "CalendarClock"
           }
         ]
@@ -157,48 +157,52 @@
       "faq": {
         "id": "faq",
         "title": "What Is Seedance FAQ",
-        "description": "Clear answers for the most common Seedance searches and workflows.",
+        "description": "Direct answers about ByteDance Seedance ownership, versions, online access, and naming variants.",
         "items": [
           {
-            "question": "What is Seedance?",
-            "answer": "Seedance is ByteDance Seed’s generative video model family. It can create or transform video from prompts and reference materials, with capabilities varying by version and provider."
+            "question": "What is Seedance used for?",
+            "answer": "Seedance generates and edits short-to-medium AI videos from text descriptions, reference images, source clips, and audio cues. Teams use it for creative previsualization, product shots, social clips, and motion studies."
           },
           {
-            "question": "Who created Seedance?",
-            "answer": "Seedance was created by ByteDance’s Seed team. Official Seed pages publish the model announcements and capability descriptions."
+            "question": "Who developed and owns Seedance?",
+            "answer": "Seedance is developed and owned by ByteDance’s Seed team. Third-party sites—including Seadance Video—are independent platforms offering access to supported models and documentation rather than the model owner."
           },
           {
-            "question": "Who owns Seedance?",
-            "answer": "Seedance belongs to ByteDance. A website or provider that offers access may be an independent platform rather than the model owner."
+            "question": "What is the difference between Seedance 2.0, 2.5, and 2.5 Flash?",
+            "answer": "Seedance 2.0 powers widely available text, image, and reference-video workflows today. Seedance 2.5 adds longer 30-second single-pass storytelling, expanded multimodal references, and fine-grained editing on supported providers, while Seedance 2.5 Flash trades peak resolution for faster, lower-cost 480p/720p take iteration."
           },
           {
-            "question": "What is Seedance 2.0?",
-            "answer": "Seedance 2.0 is a multimodal video model used for text-to-video, image-to-video, video references, editing, and audio-visual workflows on supported surfaces."
+            "question": "Is Seedance open source or downloadable for local GPUs?",
+            "answer": "No official open-weights local package has been released for Seedance 2.0 or 2.5. Legitimate access runs through hosted consumer products, official cloud APIs like BytePlus ModelArk, or authorized web platforms."
           },
           {
-            "question": "What is Seedance 2.5?",
-            "answer": "Seedance 2.5 is a newer ByteDance Seed video model focused on longer storytelling, broader multimodal references, and more precise editing."
+            "question": "How is Seedance different from Seedream?",
+            "answer": "Seedance is ByteDance Seed’s AI video model family, whereas Seedream is its AI image generation family. Creators often design a first frame in an image generator and bring it into Seedance for animation."
           },
           {
-            "question": "Are “seadance,” “seeddance,” and “sedance” different products?",
-            "answer": "They are common spelling variants in search queries. The official name is Seedance; use the correctly spelled name when checking sources or signing up."
+            "question": "Can I try Seedance online on Seadance Video right now?",
+            "answer": "Yes. You can open the Seedance 2.0 online generator on this site to run text-to-video, image-to-video, and supported reference workflows after checking the credit estimate."
+          },
+          {
+            "question": "Are “seadance,” “seeddance,” and “sedance” the same model?",
+            "answer": "Yes—those are common search misspellings for ByteDance’s official model name, Seedance. Always verify the exact model identifier when consulting API documentation or billing pages."
           }
         ]
       },
       "cta": {
         "id": "cta",
-        "title": "Explore the Seedance model family",
-        "description": "Read the version hub for current access details, or try the supported Seedance 2.0 workflow directly in the browser.",
+        "title": "Start testing Seedance workflows today",
+        "description": "Generate your first clip in the live Seedance 2.0 browser tool, or review the Seedance 2.5 hub for release specs, Flash tiers, and API access.",
         "buttons": [
           {
-            "title": "Explore Seedance 2.5",
-            "url": "/seedance-2-5",
-            "icon": "Sparkles"
+            "title": "Try Seedance 2.0 Online",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
           },
           {
-            "title": "Create with Seedance 2.0",
-            "url": "/seedance-2-0#generator",
-            "icon": "Video",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
+            "icon": "Sparkles",
             "variant": "outline"
           }
         ],

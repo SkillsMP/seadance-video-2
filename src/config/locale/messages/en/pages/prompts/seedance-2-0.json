@@ -33,7 +33,7 @@
         "title": "The Seedance 2.0 prompt formula",
         "description": "A useful prompt behaves like a compact shot brief: identity and setting first, then action and timing, followed by camera, light, sound, style, and constraints.",
         "image": {
-          "src": "https://picsum.photos/seed/prompts-seedance-2-0-intro/1200/800",
+          "src": "/imgs/examples/video/glacier-titan.jpg",
           "alt": "Seedance 2.0 Prompt Guide workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Use a beginning, a single camera path, a visible action, and a clear ending pose instead of stacking several unrelated shots.",
             "icon": "Clapperboard",
             "image": {
-              "src": "https://picsum.photos/seed/prompts-seedance-2-0-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Cinematic story prompt"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Tell the model what to preserve from the reference image and what motion, camera change, or environment response to add.",
             "icon": "ImagePlay",
             "image": {
-              "src": "https://picsum.photos/seed/prompts-seedance-2-0-benefit-2/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Image-to-video prompt"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Describe the product surface, hand interaction, lighting reflections, background, and the exact commercial framing you need.",
             "icon": "Box",
             "image": {
-              "src": "https://picsum.photos/seed/prompts-seedance-2-0-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Product demonstration prompt"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Repeat the identity anchors and limit the action to a small number of changes so face, costume, and proportions stay stable.",
             "icon": "UserRoundCheck",
             "image": {
-              "src": "https://picsum.photos/seed/prompts-seedance-2-0-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_3.jpg",
               "alt": "Character consistency prompt"
             }
           }

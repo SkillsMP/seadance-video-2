@@ -173,7 +173,7 @@
         "title": "Production Use Case Alignment",
         "description": "Where to deploy ByteDance Seedance vs MiniMax Hailuo in a professional content pipeline.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-vs-minimax-cases/1200/800",
+          "src": "/imgs/examples/video/glacier-titan.jpg",
           "alt": "Seedance vs MiniMax Production Workflows"
         },
         "buttons": [

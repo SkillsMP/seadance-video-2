@@ -33,7 +33,7 @@
         "title": "Troubleshoot the failure layer first",
         "description": "Identify whether the problem is access, input validation, moderation, queueing, generation quality, output delivery, or billing—including a Face ID Seedance error or Seedance 2.0 supported languages question—before changing the prompt.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-troubleshooting-intro/1200/800",
+          "src": "/imgs/seadance/feature_2.jpg",
           "alt": "Seedance Troubleshooting workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Use only authorized likenesses and supported material. Remove the reference or switch to a permitted asset; never attempt to bypass identity controls.",
             "icon": "ScanFace",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-troubleshooting-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_3.jpg",
               "alt": "Real-person or face-ID error"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Replace unauthorized characters, logos, footage, or music with original or licensed references and document the source.",
             "icon": "Copyright",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-troubleshooting-benefit-2/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Copyright restriction"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Check the provider status, task history, queue, and cancellation path. Avoid creating many duplicate tasks while the first is unresolved.",
             "icon": "Hourglass",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-troubleshooting-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Stuck processing"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Capture task ID, timestamp, model, settings, and status, then use the provider support route to reconcile the account.",
             "icon": "ReceiptText",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-troubleshooting-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Credits or billing mismatch"
             }
           }

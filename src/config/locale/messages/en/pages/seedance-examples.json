@@ -33,7 +33,7 @@
         "title": "Examples should explain the shot",
         "description": "A showcase is more useful when it states the prompt, references, model version, settings, and quality criteria. Use these examples as starting points, not guarantees of identical output.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-examples-intro/1200/800",
+          "src": "/imgs/examples/video/glacier-titan.jpg",
           "alt": "Seedance Examples workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Test blocking, camera movement, scene transitions, and narrative timing before a production shoot.",
             "icon": "PanelsTopLeft",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-examples-benefit-1/1200/800",
+              "src": "/imgs/examples/video/paper-dragon.jpg",
               "alt": "Story and previsualization"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Prototype product motion, UGC-style scenes, visual hooks, and alternate aspect ratios with authorized material.",
             "icon": "Megaphone",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-examples-benefit-2/1200/800",
+              "src": "/imgs/seadance/showcase_1.jpg",
               "alt": "Advertising and ecommerce"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Coordinate motion, color, rhythm, ambience, and audio direction while checking synchronization.",
             "icon": "AudioLines",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-examples-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Music and atmosphere"
             }
           },
@@ -111,7 +111,7 @@
             "description": "Turn a process or abstract idea into a short visual demonstration with readable composition and safe references.",
             "icon": "GraduationCap",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-examples-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Education and explainers"
             }
           }

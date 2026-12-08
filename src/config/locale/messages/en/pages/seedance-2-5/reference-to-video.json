@@ -33,7 +33,7 @@
         "title": "What reference-to-video means",
         "description": "Reference-to-video uses source material to guide identity, composition, motion, style, audio, or scene structure. The prompt should explain the role of each reference instead of merely listing files.",
         "image": {
-          "src": "https://picsum.photos/seed/seedance-2-5-reference-to-video-intro/1200/800",
+          "src": "/imgs/examples/video/paper-dragon.jpg",
           "alt": "Seedance 2.5 Reference-to-Video workflow"
         },
         "buttons": [
@@ -84,7 +84,7 @@
             "description": "Reference the subject and explicitly preserve face, costume, proportions, colors, and key props while changing the action.",
             "icon": "ScanFace",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-reference-to-video-benefit-1/1200/800",
+              "src": "/imgs/seadance/showcase_3.jpg",
               "alt": "Identity lock"
             }
           },
@@ -93,7 +93,7 @@
             "description": "Use a motion clip as a starting point, then specify the new subject, setting, camera, and physical constraints.",
             "icon": "Move3d",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-reference-to-video-benefit-2/1200/800",
+              "src": "/imgs/examples/video/web-acrobat.jpg",
               "alt": "Motion transfer with intent"
             }
           },
@@ -102,7 +102,7 @@
             "description": "Use multiple references for locations, characters, and props, and define the order and spatial relationship in the prompt.",
             "icon": "PanelsTopLeft",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-reference-to-video-benefit-3/1200/800",
+              "src": "/imgs/seadance/showcase_2.jpg",
               "alt": "Scene continuity"
             }
           },
@@ -111,7 +111,7 @@
             "description": "For a background or green-screen change, name the source clip, replacement environment, lighting interaction, and timing.",
             "icon": "Edit3",
             "image": {
-              "src": "https://picsum.photos/seed/seedance-2-5-reference-to-video-benefit-4/1200/800",
+              "src": "/imgs/seadance/showcase_4.jpg",
               "alt": "Controlled edit"
             }
           }
