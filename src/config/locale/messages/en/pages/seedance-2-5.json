@@ -18,7 +18,7 @@
           },
           {
             "title": "Explore Seedance 2.5 API",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -44,7 +44,7 @@
           },
           {
             "title": "Explore Seedance 2.5 API",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -117,7 +117,7 @@
           },
           {
             "title": "Explore Seedance 2.5 API",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "variant": "outline"
           }
         ]
@@ -202,7 +202,7 @@
           },
           {
             "title": "Explore Seedance 2.5 API",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }

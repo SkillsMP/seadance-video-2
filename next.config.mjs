@@ -98,6 +98,47 @@ const nextConfig = {
         destination: '/',
         permanent: false,
       },
+      // P1 SEO duplicate/cannibalization consolidations (301)
+      {
+        source: '/seedance-pricing',
+        destination: '/seedance-2-5/pricing',
+        permanent: true,
+      },
+      {
+        source: '/seedance/platforms',
+        destination: '/seedance-2-5/platforms',
+        permanent: true,
+      },
+      {
+        source: '/seedance-2-5/examples',
+        destination: '/seedance-examples',
+        permanent: true,
+      },
+      {
+        source: '/seedance-2-5/api',
+        destination: '/seedance-api',
+        permanent: true,
+      },
+      {
+        source: '/seedance/versions',
+        destination: '/blog/seedance-release-history',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-5-release-date-and-overview',
+        destination: '/blog/seedance-release-history',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-review-reddit',
+        destination: '/blog/seedance-2-5-review-reddit',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-0-resolution-guide',
+        destination: '/blog/seedance-2-5-1080p-guide',
+        permanent: true,
+      },
     ];
   },
   async headers() {

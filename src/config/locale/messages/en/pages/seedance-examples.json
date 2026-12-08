@@ -17,8 +17,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }
@@ -43,8 +43,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }
@@ -169,7 +169,11 @@
           },
           {
             "question": "Are Seedance 2.5 examples available?",
-            "answer": "Official Seed pages publish Seedance 2.5 capability examples, while provider access varies. Use the 2.5 examples guide to plan a reproducible test."
+            "answer": "Official ByteDance Seed pages publish Seedance 2.5 capability examples—including 30-second one-take narratives, clay-render blockouts, green-screen edits, and multimodal reference scenes—while provider access varies by platform and region."
+          },
+          {
+            "question": "Can Seedance 2.5 make 30-second examples?",
+            "answer": "Official Seedance 2.5 materials describe up to 30 seconds per generation with multi-round extensions. Confirm the exact duration ceiling on your chosen provider, account tier, and API endpoint."
           },
           {
             "question": "Why do my Seedance examples look different?",
@@ -192,8 +196,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }

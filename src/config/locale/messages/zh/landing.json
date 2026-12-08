@@ -181,13 +181,13 @@
               "target": "_self"
             },
             {
-              "title": "Reddit 社区评测",
-              "url": "/blog/seedance-review-reddit",
+              "title": "Seedance Reddit 评测",
+              "url": "/blog/seedance-2-5-review-reddit",
               "target": "_self"
             },
             {
-              "title": "Seedance 2.5 Reddit 评测",
-              "url": "/blog/seedance-2-5-review-reddit",
+              "title": "Seedance 版本发布历史",
+              "url": "/blog/seedance-release-history",
               "target": "_self"
             }
           ]
@@ -196,13 +196,8 @@
           "title": "开发者与高级工作流",
           "children": [
             {
-              "title": "Seedance API",
+              "title": "Seedance API 指南",
               "url": "/seedance-api",
-              "target": "_self"
-            },
-            {
-              "title": "Seedance 2.5 API 指南",
-              "url": "/seedance-2-5/api",
               "target": "_self"
             },
             {

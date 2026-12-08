@@ -12,9 +12,10 @@
         "description": "A practical Seedance API overview for developers comparing official access, provider documentation, API keys, Seedance API pricing, task creation, video inputs, and production safeguards.",
         "buttons": [
           {
-            "title": "Read Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
-            "icon": "Code2"
+            "title": "Read Official BytePlus Docs",
+            "url": "https://docs.byteplus.com/en/docs/byteplus_las/video_gen_enhanced",
+            "icon": "ExternalLink",
+            "target": "_blank"
           },
           {
             "title": "Use Seedance 2.0 Online",
@@ -38,9 +39,10 @@
         },
         "buttons": [
           {
-            "title": "Read Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
-            "icon": "Code2"
+            "title": "Read Official BytePlus Docs",
+            "url": "https://docs.byteplus.com/en/docs/byteplus_las/video_gen_enhanced",
+            "icon": "ExternalLink",
+            "target": "_blank"
           },
           {
             "title": "Use Seedance 2.0 Online",
@@ -168,8 +170,12 @@
             "answer": "It is the provider API surface for supported Seedance 2.0 video generation workflows. The model ID, input schema, output limits, and price should be copied from current documentation."
           },
           {
-            "question": "What is the Seedance 2.5 API?",
-            "answer": "BytePlus ModelArk currently documents a Seedance 2.5 video-generation model in supported markets. See the dedicated guide for version-specific access and request planning."
+            "question": "What is the Seedance 2.5 API and model ID?",
+            "answer": "BytePlus ModelArk documents Dreamina Seedance 2.5 video generation in supported markets, including versioned model identifiers, up-to-30-second generation limits, and multimodal reference roles. Always copy the exact model ID from the live BytePlus reference rather than guessing a slug."
+          },
+          {
+            "question": "Can I call the Seedance API from a client-side app?",
+            "answer": "No. Keep API credentials and provider calls on a server or trusted edge function. Your frontend should submit an authorized job to your backend rather than exposing a provider secret in browser JavaScript."
           },
           {
             "question": "How do I get a Seedance API key?",
@@ -191,9 +197,10 @@
         "description": "Read the provider docs, run one authorized task, and verify the returned video before building a larger Seedance integration.",
         "buttons": [
           {
-            "title": "Read Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
-            "icon": "Code2"
+            "title": "Read Official BytePlus Docs",
+            "url": "https://docs.byteplus.com/en/docs/byteplus_las/video_gen_enhanced",
+            "icon": "ExternalLink",
+            "target": "_blank"
           },
           {
             "title": "Use Seedance 2.0 Online",
