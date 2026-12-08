@@ -47,17 +47,14 @@ export default async function BlogPage({
     const page = pageNum || 1;
     const limit = pageSize || 30;
 
-    const { posts: allPosts, categories: allCategories } =
-      await getPostsAndCategories({
-        locale,
-        page,
-        limit,
-      });
+    const { posts: allPosts } = await getPostsAndCategories({
+      locale,
+      page,
+      limit,
+    });
 
     posts = allPosts;
-    categories = allCategories;
-
-    categories.unshift(currentCategory);
+    categories = [];
   } catch (error) {
     console.log('getting posts failed:', error);
   }

@@ -266,26 +266,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Blog Categories -->
-  <url>
-    <loc>https://seadance.video/blog/category/news-updates</loc>
-    <lastmod>2026-08-11T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://seadance.video/blog/category/tutorials-guides</loc>
-    <lastmod>2026-08-11T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://seadance.video/blog/category/technical-deep-dive</loc>
-    <lastmod>2026-08-11T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
   <url>
     <loc>https://seadance.video/hotel-lobby-ai</loc>
     <lastmod>2026-09-30T00:00:00+08:00</lastmod>
