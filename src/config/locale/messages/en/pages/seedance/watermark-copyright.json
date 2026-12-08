@@ -13,7 +13,7 @@
         "buttons": [
           {
             "title": "Read Seedance Pricing",
-            "url": "/seedance-pricing",
+            "url": "/seedance-2-5/pricing",
             "icon": "CreditCard"
           },
           {
@@ -39,7 +39,7 @@
         "buttons": [
           {
             "title": "Read Seedance Pricing",
-            "url": "/seedance-pricing",
+            "url": "/seedance-2-5/pricing",
             "icon": "CreditCard"
           },
           {
@@ -192,7 +192,7 @@
         "buttons": [
           {
             "title": "Read Seedance Pricing",
-            "url": "/seedance-pricing",
+            "url": "/seedance-2-5/pricing",
             "icon": "CreditCard"
           },
           {

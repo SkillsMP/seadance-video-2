@@ -49,6 +49,16 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/blog/category',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/category/:slug*',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
         source: '/prompts',
         destination: '/#generator',
         permanent: false,
@@ -56,12 +66,12 @@ const nextConfig = {
       {
         source: '/create',
         destination: '/#generator',
-        permanent: false,
+        permanent: true,
       },
       {
         source: '/hairstyles',
         destination: '/#generator',
-        permanent: false,
+        permanent: true,
       },
       {
         source: '/ai-image-generator',
@@ -69,9 +79,81 @@ const nextConfig = {
         permanent: false,
       },
       {
+        source: '/ai-video-generator',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/chat',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/chat/:path*',
+        destination: '/',
+        permanent: true,
+      },
+      {
         source: '/docs/:path*',
         destination: '/',
         permanent: false,
+      },
+      // P1 SEO duplicate/cannibalization consolidations (301)
+      {
+        source: '/seedance-pricing',
+        destination: '/seedance-2-5/pricing',
+        permanent: true,
+      },
+      {
+        source: '/seedance/platforms',
+        destination: '/seedance-2-5/platforms',
+        permanent: true,
+      },
+      {
+        source: '/seedance-2-5/examples',
+        destination: '/seedance-examples',
+        permanent: true,
+      },
+      {
+        source: '/seedance-2-5/api',
+        destination: '/seedance-api',
+        permanent: true,
+      },
+      {
+        source: '/seedance/versions',
+        destination: '/blog/seedance-release-history',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-5-release-date-and-overview',
+        destination: '/blog/seedance-release-history',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-review-reddit',
+        destination: '/blog/seedance-2-5-review-reddit',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-0-resolution-guide',
+        destination: '/blog/seedance-2-5-1080p-guide',
+        permanent: true,
+      },
+      // P2 SEO low-performing orphan page consolidations (301)
+      {
+        source: '/seedance/video-to-video',
+        destination: '/seedance-2-5/reference-to-video',
+        permanent: true,
+      },
+      {
+        source: '/use-cases/seedance-ugc-video',
+        destination: '/seedance-examples',
+        permanent: true,
+      },
+      {
+        source: '/blog/seedance-2-5-long-video-extension-guide',
+        destination: '/how-to-use-seedance',
+        permanent: true,
       },
     ];
   },

@@ -17,8 +17,8 @@
             "icon": "CreditCard"
           },
           {
-            "title": "Open Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
+            "title": "Open Seedance API Guide",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -43,8 +43,8 @@
             "icon": "CreditCard"
           },
           {
-            "title": "Open Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
+            "title": "Open Seedance API Guide",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -182,6 +182,14 @@
           {
             "question": "Can a free Seedance 2.5 trial be used commercially?",
             "answer": "Usually you must check the provider’s plan and model terms. A free trial does not automatically grant commercial rights, and rights for references, music, and likeness still matter."
+          },
+          {
+            "question": "How much does Seedance 2.0 cost?",
+            "answer": "Seedance 2.0 cost depends on the provider, model tier (Standard, Fast, or Mini), duration, resolution, input material, and plan. On Seadance Video, the browser generator displays the credit estimate before submission, and live credit packs are listed on /pricing."
+          },
+          {
+            "question": "Why did my Seedance generation fail or return credits?",
+            "answer": "Provider systems reserve or refund credits according to task status and moderation rules. Check your account task history and support policy before submitting repeated blind retries."
           }
         ]
       },
@@ -196,8 +204,8 @@
             "icon": "CreditCard"
           },
           {
-            "title": "Open Seedance 2.5 API Guide",
-            "url": "/seedance-2-5/api",
+            "title": "Open Seedance API Guide",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedance 2.5 Reference to Video: Workflow, Limits & Examples",
-    "description": "Learn how Seedance 2.5 reference-to-video workflows use images, video, audio, and prompts for controlled motion, identity, editing, and scene continuity."
+    "title": "Seedance 2.5 Reference to Video & Video-to-Video Guide",
+    "description": "Learn how Seedance 2.5 reference-to-video and video-to-video editing workflows use images, clips, audio, and prompts for controlled motion, style, green-screen, and scene continuity."
   },
   "page": {
     "title": "Seedance 2.5 Reference to Video",
@@ -182,6 +182,14 @@
           {
             "question": "Why does a reference workflow change the person or product?",
             "answer": "References guide a probabilistic generation. Use clearer identity anchors, fewer simultaneous actions, explicit preservation constraints, and a simpler camera path; always confirm you have rights to the source."
+          },
+          {
+            "question": "Does Seedance support video-to-video editing and green-screen replacement?",
+            "answer": "Supported Seedance 2.0 surfaces expose reference-video and video-to-video workflows, while official Seedance 2.5 materials also describe green-screen and time-window editing. Confirm the active mode and provider rules, use authorized footage, and specify lighting and perspective for any replacement scene."
+          },
+          {
+            "question": "Why do frames drop or flicker in video-to-video edits?",
+            "answer": "Long or complex source clips, fast camera movement, ambiguous instructions, and too many simultaneous edits reduce continuity. Start with a short clip and isolate one transformation before adding complexity."
           }
         ]
       },

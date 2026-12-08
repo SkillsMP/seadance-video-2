@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedance Examples: AI Video Showcase & Prompt Ideas",
-    "description": "Browse Seedance 2.0 and 2.5 example ideas, cinematic prompts, product concepts, social videos, and practical ways to evaluate an AI video result."
+    "title": "Seedance Examples: AI Video Showcase, UGC Ads & Prompt Ideas",
+    "description": "Browse Seedance 2.0 and 2.5 example ideas, cinematic prompts, product concepts, UGC social ads, and practical ways to evaluate an AI video result."
   },
   "page": {
     "title": "Seedance Examples",
@@ -17,8 +17,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }
@@ -43,8 +43,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }
@@ -169,7 +169,11 @@
           },
           {
             "question": "Are Seedance 2.5 examples available?",
-            "answer": "Official Seed pages publish Seedance 2.5 capability examples, while provider access varies. Use the 2.5 examples guide to plan a reproducible test."
+            "answer": "Official ByteDance Seed pages publish Seedance 2.5 capability examples—including 30-second one-take narratives, clay-render blockouts, green-screen edits, and multimodal reference scenes—while provider access varies by platform and region."
+          },
+          {
+            "question": "Can Seedance 2.5 make 30-second examples?",
+            "answer": "Official Seedance 2.5 materials describe up to 30 seconds per generation with multi-round extensions. Confirm the exact duration ceiling on your chosen provider, account tier, and API endpoint."
           },
           {
             "question": "Why do my Seedance examples look different?",
@@ -178,6 +182,14 @@
           {
             "question": "Can Seedance create demo videos for an app?",
             "answer": "It can be evaluated for app concepts or product demonstrations, but use authorized UI, logos, people, and music and verify the final result before publishing."
+          },
+          {
+            "question": "Can Seedance make UGC product ads for ecommerce and social media?",
+            "answer": "Yes—Seedance 2.0 and 2.5 can be evaluated for 9:16 creator-style hooks, product demos, and social ad concepts where the chosen provider exposes the needed input workflows. Verify packaging accuracy, readable captions, music licenses, likeness permissions, and commercial plan terms before running paid ads."
+          },
+          {
+            "question": "How do I keep a consistent creator or product across UGC variants?",
+            "answer": "Use authorized identity or product anchors, keep wardrobe, framing, and lighting stable, and change only one hook, proof shot, or call to action per variant so performance differences stay clear and visual drift stays minimal."
           }
         ]
       },
@@ -192,8 +204,8 @@
             "icon": "Video"
           },
           {
-            "title": "See Seedance 2.5 Examples",
-            "url": "/seedance-2-5/examples",
+            "title": "Explore Seedance 2.5 Hub",
+            "url": "/seedance-2-5",
             "icon": "Sparkles",
             "variant": "outline"
           }

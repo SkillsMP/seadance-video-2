@@ -18,7 +18,7 @@
           },
           {
             "title": "Read API Access Guide",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -44,7 +44,7 @@
           },
           {
             "title": "Read API Access Guide",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }
@@ -182,6 +182,14 @@
           {
             "question": "Can I use Seedance 2.5 on this site?",
             "answer": "The browser generator on Seadance Video currently uses Seedance 2.0. Use this page to research external access and the official provider documentation."
+          },
+          {
+            "question": "Where can I use Seedance 2.0?",
+            "answer": "Access depends on the provider and region. Seadance Video currently exposes Seedance 2.0 through its browser generator, while official ByteDance products, BytePlus ModelArk, and third-party platforms offer additional surfaces."
+          },
+          {
+            "question": "Is Seadance Video an official ByteDance site?",
+            "answer": "No. Seadance Video is an independent third-party platform. ByteDance Seed is the model owner; provider access and site features are separate."
           }
         ]
       },
@@ -197,7 +205,7 @@
           },
           {
             "title": "Read API Access Guide",
-            "url": "/seedance-2-5/api",
+            "url": "/seedance-api",
             "icon": "Code2",
             "variant": "outline"
           }

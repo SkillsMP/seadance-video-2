@@ -1,7 +1,15 @@
 import { ReactNode } from 'react';
+import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
 import { ConsoleLayout } from '@/shared/blocks/console/layout';
+
+export const metadata: Metadata = {
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default async function SettingsLayout({
   children,

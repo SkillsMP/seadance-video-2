@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "How to Use Seedance: Step-by-Step AI Video Guide",
-    "description": "Learn how to use Seedance 2.0, choose a supported workflow, write a usable video prompt, and review the result before you publish."
+    "description": "Learn how to use Seedance 2.0 and 2.5, choose a supported workflow, plan longer or extended clips, write a usable video prompt, and review the result before you publish."
   },
   "page": {
     "title": "How to Use Seedance",
@@ -178,6 +178,14 @@
           {
             "question": "How do I make a Seedance video prompt better?",
             "answer": "Specify the subject, action, timing, camera, lighting, sound, and constraints. A short, testable shot is usually easier to improve than a prompt with many unrelated scenes."
+          },
+          {
+            "question": "Can Seedance 2.5 generate 30-second or 60-second long videos?",
+            "answer": "Official ByteDance Seed materials describe up to 30 seconds per Seedance 2.5 generation with multi-round extensions, rather than a guaranteed single 60-second render on every platform. Actual duration caps and costs depend on the provider, mode, resolution, and plan; this site’s browser generator currently runs Seedance 2.0."
+          },
+          {
+            "question": "How do I extend a Seedance video without losing continuity?",
+            "answer": "End the base clip on a clear pose with a stable camera, repeat core invariants (identity, wardrobe, lighting direction, and camera height), describe one observable next action instead of a vague continuation, and inspect the seam side by side for visual or audio jumps."
           }
         ]
       },

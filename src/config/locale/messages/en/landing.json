@@ -191,13 +191,13 @@
               "target": "_self"
             },
             {
-              "title": "Reddit Community Review",
-              "url": "/blog/seedance-review-reddit",
+              "title": "Seedance Reddit Review",
+              "url": "/blog/seedance-2-5-review-reddit",
               "target": "_self"
             },
             {
-              "title": "Seedance 2.5 Reddit Review",
-              "url": "/blog/seedance-2-5-review-reddit",
+              "title": "Seedance Release History",
+              "url": "/blog/seedance-release-history",
               "target": "_self"
             }
           ]
@@ -206,13 +206,8 @@
           "title": "Developers & Workflows",
           "children": [
             {
-              "title": "Seedance API",
+              "title": "Seedance API Guide",
               "url": "/seedance-api",
-              "target": "_self"
-            },
-            {
-              "title": "Seedance 2.5 API Guide",
-              "url": "/seedance-2-5/api",
               "target": "_self"
             },
             {
