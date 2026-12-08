@@ -49,6 +49,16 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/blog/category',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/blog/category/:slug*',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
         source: '/prompts',
         destination: '/#generator',
         permanent: false,
@@ -56,17 +66,32 @@ const nextConfig = {
       {
         source: '/create',
         destination: '/#generator',
-        permanent: false,
+        permanent: true,
       },
       {
         source: '/hairstyles',
         destination: '/#generator',
-        permanent: false,
+        permanent: true,
       },
       {
         source: '/ai-image-generator',
         destination: '/#generator',
         permanent: false,
+      },
+      {
+        source: '/ai-video-generator',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/chat',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/chat/:path*',
+        destination: '/',
+        permanent: true,
       },
       {
         source: '/docs/:path*',

@@ -49,9 +49,10 @@ export const localeMessagesPaths = [
   'pages/showcases',
   'pages/prompts',
   'pages/blog',
-  'pages/updates',
-  'pages/create',
-  'pages/hairstyles',
+  // 页面冷藏：恢复时取消注释
+  // 'pages/updates',
+  // 'pages/create',
+  // 'pages/hairstyles',
   'pages/seedance-2-0',
   'admin/prompts',
   'admin/showcases',
