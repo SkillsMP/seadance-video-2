@@ -28,6 +28,15 @@ const singleProviderBranchIndex = source.indexOf(
   '} else if (provider && model) {',
   fallbackLoopIndex
 );
+const singleModerationIndex = source.indexOf(
+  'await moderateGenerationInput({',
+  singleProviderBranchIndex
+);
+const singleGenerationIndex = source.indexOf(
+  'await createProviderTask(',
+  singleProviderBranchIndex
+);
+const taskCreationIndex = source.indexOf('await createAITask(');
 
 assert.notEqual(candidatePlansIndex, -1, 'candidate plans block is missing');
 assert.notEqual(inputModerationIndex, -1, 'candidate input moderation is missing');
@@ -41,11 +50,22 @@ assert.ok(
   inputModerationIndex < fallbackLoopIndex,
   'candidate input moderation must run before provider fallback loop'
 );
+assert.ok(
+  singleModerationIndex > singleProviderBranchIndex &&
+    singleModerationIndex < singleGenerationIndex,
+  'single provider input moderation must precede generation'
+);
+assert.ok(
+  inputModerationIndex < taskCreationIndex &&
+    singleGenerationIndex < taskCreationIndex,
+  'both paths must moderate before creating the task and charging credits'
+);
 
 const candidateFallbackBlock = source.slice(
   fallbackLoopIndex,
   singleProviderBranchIndex
 );
+assert.match(candidateFallbackBlock, /await\s+createProviderTask\s*\(/);
 assert.equal(
   /await\s+moderateGenerationInput\s*\(/.test(candidateFallbackBlock),
   false,

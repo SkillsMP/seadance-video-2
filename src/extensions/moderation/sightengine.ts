@@ -18,6 +18,14 @@ const VIDEO_SYNC_ENDPOINT =
   'https://api.sightengine.com/1.0/video/check-sync.json';
 
 const TEXT_MODELS = ['general', 'self-harm'];
+const TEXT_CLASSES = [
+  'sexual',
+  'discriminatory',
+  'insulting',
+  'violent',
+  'toxic',
+  'self-harm',
+];
 const TEXT_CATEGORIES = [
   'profanity',
   'drug',
@@ -82,11 +90,28 @@ export async function checkText(
   text: string,
   config: SightengineConfig
 ): Promise<ModerationResult> {
+  if (/\p{Script=Han}/u.test(text)) {
+    const result = await checkTextLanguage(text, config, 'zh');
+    if (result.decision === 'block') {
+      return result;
+    }
+  }
+
+  return checkTextLanguage(text, config, 'en');
+}
+
+async function checkTextLanguage(
+  text: string,
+  config: SightengineConfig,
+  language: 'zh' | 'en'
+): Promise<ModerationResult> {
   const body = new FormData();
   body.append('text', text);
-  body.append('lang', 'en');
-  body.append('mode', 'rules,ml');
-  body.append('models', TEXT_MODELS.join(','));
+  body.append('lang', language);
+  body.append('mode', language === 'en' ? 'rules,ml' : 'rules');
+  if (language === 'en') {
+    body.append('models', TEXT_MODELS.join(','));
+  }
   body.append('categories', TEXT_CATEGORIES.join(','));
   body.append('api_user', config.apiUser);
   body.append('api_secret', config.apiSecret);
@@ -104,7 +129,7 @@ export async function checkText(
     }
   );
 
-  return normalizeTextResult(raw);
+  return normalizeTextResult(raw, language);
 }
 
 export async function checkImageUrl(
@@ -281,8 +306,12 @@ function hashString(value: string): string {
   return (hash >>> 0).toString(16).padStart(8, '0');
 }
 
-function normalizeTextResult(raw: unknown): ModerationResult {
+function normalizeTextResult(
+  raw: unknown,
+  language: 'zh' | 'en'
+): ModerationResult {
   const categories = new Set<string>();
+  const missingFields: string[] = [];
   const data = asRecord(raw);
   if (!data) {
     throw new Error('Sightengine moderation failed');
@@ -291,24 +320,37 @@ function normalizeTextResult(raw: unknown): ModerationResult {
   for (const category of TEXT_CATEGORIES) {
     const ruleResult = asRecord(data[category]);
     const matches = ruleResult?.matches;
-    if (Array.isArray(matches) && hasBlockingRuleMatches(category, matches)) {
+    if (!Array.isArray(matches)) {
+      missingFields.push(`${category}.matches`);
+    } else if (hasBlockingRuleMatches(category, matches)) {
       categories.add(category);
     }
   }
 
-  const moderationClasses = asRecord(data.moderation_classes);
-  const available = moderationClasses?.available;
-  if (Array.isArray(available)) {
-    for (const category of available) {
-      if (typeof category !== 'string') {
-        continue;
+  if (language === 'en') {
+    const scores = asRecord(data.moderation_classes);
+    const classes = new Set(TEXT_CLASSES);
+    if (Array.isArray(scores?.available)) {
+      for (const name of scores.available) {
+        if (typeof name === 'string') classes.add(name);
       }
-
-      const score = moderationClasses?.[category];
-      if (typeof score === 'number' && score >= SCORE_THRESHOLD) {
+    }
+    for (const category of classes) {
+      const score = scores?.[category];
+      if (typeof score !== 'number' || !(score >= 0 && score <= 1)) {
+        if (TEXT_CLASSES.includes(category)) {
+          missingFields.push(`moderation_classes.${category}`);
+        }
+      } else if (score >= SCORE_THRESHOLD) {
         categories.add(category);
       }
     }
+  }
+
+  if (!categories.size && missingFields.length) {
+    throw new Error(
+      `Incomplete Sightengine text response (${language}): ${missingFields.join(', ')}`
+    );
   }
 
   return {

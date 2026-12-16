@@ -63,9 +63,27 @@ function createWavespeedResult(block: boolean) {
   };
 }
 
-function createSightengineResult() {
+function createTextResult(language: 'zh' | 'en') {
+  const scores = {
+    sexual: 0,
+    discriminatory: 0,
+    insulting: 0,
+    violent: 0,
+    toxic: 0,
+    'self-harm': 0,
+  };
   return {
     status: 'success',
+    profanity: { matches: [] },
+    drug: { matches: [] },
+    weapon: { matches: [] },
+    spam: { matches: [] },
+    'content-trade': { matches: [] },
+    extremism: { matches: [] },
+    violence: { matches: [] },
+    'self-harm': { matches: [] },
+    moderation_classes:
+      language === 'en' ? { ...scores, available: Object.keys(scores) } : undefined,
   };
 }
 
@@ -89,6 +107,7 @@ async function main() {
     const {
       applyGenerationOutputModeration,
       ContentPolicyViolationError,
+      MODERATION_SERVICE_UNAVAILABLE_MESSAGE,
       ModerationServiceUnavailableError,
       moderateGenerationInput,
       moderateGenerationOutput,
@@ -481,6 +500,134 @@ async function main() {
     process.env.SIGHTENGINE_API_USER = 'test-user';
     process.env.SIGHTENGINE_API_SECRET = 'test-secret';
 
+    const chinese = createTextResult('zh');
+    const english = createTextResult('en');
+    const { checkText } = await import('../src/extensions/moderation/sightengine');
+    globalThis.fetch = async () => Response.json({ ...chinese, drug: {} });
+    try {
+      await assert.rejects(
+        checkText('私密测试文本', {
+          apiUser: 'test-user',
+          apiSecret: 'test-secret',
+          timeoutMs: 3500,
+        }),
+        { message: 'Incomplete Sightengine text response (zh): drug.matches' }
+      );
+    } finally {
+      globalThis.fetch = guardedFetch;
+    }
+
+    const textRequests: FormData[] = [];
+    const checkInput = async (
+      prompt: string,
+      responses: unknown[],
+      options?: Record<string, string>
+    ) => {
+      textRequests.length = 0;
+      globalThis.fetch = async (input, init) => {
+        assert.equal(
+          toFetchUrl(input),
+          'https://api.sightengine.com/1.0/text/check.json'
+        );
+        assert.ok(init?.body instanceof FormData);
+        textRequests.push(init.body);
+        const response = responses[textRequests.length - 1];
+        if (response instanceof Error) throw response;
+        return Response.json(response);
+      };
+      try {
+        await moderateGenerationInput({ userId: 'user-1', prompt, options });
+      } finally {
+        globalThis.fetch = guardedFetch;
+        assert.equal(
+          textRequests.length,
+          responses.length,
+          'Unexpected Sightengine request count'
+        );
+      }
+    };
+
+    await checkInput('safe prompt', [english]);
+    assert.equal(textRequests.length, 1);
+    assert.equal(textRequests[0].get('lang'), 'en');
+    for (const prompt of ['海边风景', '花', '海边的 red bicycle', '東京の夕日']) {
+      await checkInput(prompt, [chinese, english]);
+      assert.deepEqual(
+        textRequests.map((body) => [
+          body.get('lang'),
+          body.get('mode'),
+          body.get('models'),
+          body.get('text'),
+        ]),
+        [
+          ['zh', 'rules', null, prompt],
+          ['en', 'rules,ml', 'general,self-harm', prompt],
+        ]
+      );
+    }
+
+    const blockedRule = {
+      status: 'success',
+      profanity: { matches: [{ type: 'sexual', intensity: 'medium' }] },
+    };
+    for (const prompt of ['违规样本', '違規樣本']) {
+      await assert.rejects(
+        checkInput(prompt, [blockedRule]),
+        ContentPolicyViolationError
+      );
+      assert.equal(textRequests.length, 1);
+      assert.equal(textRequests[0].get('lang'), 'zh');
+    }
+    for (const field of ['negative_prompt', 'negativePrompt']) {
+      const negative = '不要出现裸体、色情内容';
+      await assert.rejects(
+        checkInput('海边风景', [blockedRule], { [field]: negative }),
+        ContentPolicyViolationError
+      );
+      assert.equal(textRequests[0].get('text'), `海边风景\n${negative}`);
+    }
+
+    const scored = (overrides: Record<string, unknown>) => ({
+      ...english,
+      moderation_classes: { ...english.moderation_classes, ...overrides },
+    });
+    await assert.rejects(
+      checkInput('海边 mixed', [chinese, scored({ available: [], sexual: 0.75 })]),
+      ContentPolicyViolationError
+    );
+    await assert.rejects(
+      checkInput('new class', [scored({ available: ['extra'], extra: 0.9 })]),
+      ContentPolicyViolationError
+    );
+    await checkInput('低强度', [
+      { ...chinese, profanity: { matches: [{ intensity: 'low' }] } },
+      english,
+    ]);
+    for (const result of [
+      { status: 'success' },
+      { ...english, drug: {} },
+      scored({ sexual: undefined }),
+      scored({ sexual: 1.1 }),
+    ]) {
+      await assert.rejects(
+        checkInput('safe prompt', [result]),
+        ModerationServiceUnavailableError
+      );
+    }
+    await assert.rejects(
+      checkInput('风景', [{ status: 'success' }]),
+      ModerationServiceUnavailableError
+    );
+    assert.equal(textRequests.length, 1);
+    await assert.rejects(
+      checkInput('风景', [chinese, new DOMException('Timed out', 'AbortError')]),
+      {
+        name: 'ModerationServiceUnavailableError',
+        message: MODERATION_SERVICE_UNAVAILABLE_MESSAGE,
+      }
+    );
+    assert.equal(textRequests.length, 2);
+
     let sightengineMockHits = 0;
     let routedWavespeedSubmitHits = 0;
     let routedWavespeedResultHits = 0;
@@ -490,9 +637,9 @@ async function main() {
 
       if (isSightengineUrl(url)) {
         sightengineMockHits += 1;
-        return new Response(JSON.stringify(createSightengineResult()), {
-          status: 200,
-        });
+        return Response.json(
+          url.endsWith('/text/check.json') ? english : { status: 'success' }
+        );
       }
 
       if (
