@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "title": "Seedance 2.6: Flagship vs Flash, API Access & Prompts",
+    "description": "Explore ByteDance’s Seedance 2.6 launch, compare Flagship and Flash, check API access and pricing, and try three prompts for motion, editing and clip extension."
+  },
+  "page": {
+    "title": "Seedance 2.6",
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Seedance 2.6",
+        "description": "ByteDance introduced Flagship and Flash on December 16, 2026. The update focuses on steadier motion, more consistent long takes and finer control over video edits.",
+        "buttons": [
+          {
+            "title": "Compare Flagship and Flash",
+            "url": "#versions",
+            "icon": "Layers"
+          },
+          {
+            "title": "Try Seedance 2.0",
+            "url": "/seedance-2-0#generator",
+            "variant": "outline",
+            "icon": "Video"
+          }
+        ],
+        "tip": "Seadance Video currently offers Seedance 2.0. Seedance 2.6 is not connected to this generator."
+      },
+      "versions": {
+        "block": "features",
+        "id": "versions",
+        "label": "Model guide",
+        "title": "Seedance 2.6 Flagship vs Flash",
+        "description": "Use the same short scene to compare both versions when your provider offers them. Keep the prompt, reference frame and duration identical.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "Flagship",
+            "icon": "Clapperboard",
+            "description": "Start here for a demanding shot. Pause on the fastest movement and inspect hands, faces and fine textures. Check whether the subject looks the same after leaving the frame."
+          },
+          {
+            "title": "Flash",
+            "icon": "Zap",
+            "description": "Try Flash for drafts. Time three variations of a camera move and count how many you would keep. Check the actual cost per usable take in your provider’s console."
+          },
+          {
+            "title": "Compare with Seedance 2.5",
+            "icon": "Layers",
+            "description": "Replay a 2.5 prompt that struggled with a moving camera or an extended shot. Compare the final frames, especially where an object passes behind another subject."
+          }
+        ]
+      },
+      "examples": {
+        "block": "transformations",
+        "id": "examples",
+        "title": "What changed in Seedance 2.6?",
+        "description": "The launch highlighted motion, reference consistency and editing. These clips come from our existing gallery. Use the prompts beside them to test those skills on your own footage.",
+        "items": [
+          {
+            "label": "Motion and timing",
+            "title": "Keep the subject in frame",
+            "description": "“Track a cyclist in a red jacket from the side as she rides past three stone arches. Keep both wheels visible. As she exits the last arch, drift behind her and hold the horizon level.” Watch for wheel distortion and changes in the jacket.",
+            "video": "/videos/seadance/showcase-1.webm",
+            "poster": "/imgs/seadance/showcase_1.jpg"
+          },
+          {
+            "label": "Reference and editing",
+            "title": "Change the light, keep the scene",
+            "description": "“Use the source clip’s camera path. Shift the light from noon to late afternoon. Keep the subject’s silhouette, the background layout and the timing of each movement.” Compare a frame from the middle of each clip to spot unwanted changes.",
+            "video": "/videos/seadance/showcase-3.webm",
+            "poster": "/imgs/seadance/showcase_3.jpg"
+          },
+          {
+            "label": "Clip extension",
+            "title": "Continue through the cut",
+            "description": "“Continue the final camera move at the same speed for two seconds, then ease to a stop. Keep the light direction and the relative positions of foreground objects.” Play the join twice and watch for a jump in scale or speed.",
+            "video": "/videos/seadance/showcase-4.webm",
+            "poster": "/imgs/seadance/showcase_4.jpg"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Seedance 2.6 access, API and pricing",
+        "items": [
+          {
+            "question": "When was Seedance 2.6 announced?",
+            "answer": "Volcano Engine introduced Seedance 2.6 at the FORCE conference in Shanghai on December 16, 2026. The announcement covered two versions, Flagship and Flash."
+          },
+          {
+            "question": "How can I use Seedance 2.6 online?",
+            "answer": "Check the model picker in your video platform for an explicit Seedance 2.6 entry. Confirm the selected version before spending credits. The generator linked on this page currently runs Seedance 2.0 workflows."
+          },
+          {
+            "question": "Is the Seedance 2.6 API available?",
+            "answer": "At the launch, Volcano Engine said API access would follow. Check your provider’s model catalog for an enabled endpoint in your region and copy the exact model ID from its documentation. A Seedance 2.5 endpoint will still target 2.5."
+          },
+          {
+            "question": "How much does Seedance 2.6 cost?",
+            "answer": "We do not offer a 2.6 plan or credit rate here. For a useful comparison, quote the same duration, resolution and audio settings for each version, then check how the provider bills reference video inputs."
+          },
+          {
+            "question": "Will my Seedance 2.5 prompts work with 2.6?",
+            "answer": "Reuse the scene description as a starting point. Recheck supported reference inputs and duration limits on the selected model. For the first run, give the camera one clear movement and specify the final frame."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Try the tracking shot in Seedance 2.0",
+        "description": "Start with the cyclist prompt, then change just the camera angle. Save the take you like as a baseline for a future 2.6 comparison.",
+        "buttons": [
+          {
+            "title": "Open Seedance 2.0 generator",
+            "url": "/seedance-2-0#generator",
+            "icon": "Video"
+          },
+          {
+            "title": "Explore Seedance 2.5",
+            "url": "/seedance-2-5",
+            "variant": "outline"
+          },
+          {
+            "title": "Read the launch report",
+            "url": "https://www.testingcatalog.com/capcut-says-bytedances-seedance-2-6-is-coming-soon/",
+            "target": "_blank",
+            "variant": "outline"
+          }
+        ]
+      }
+    }
+  }
+}
