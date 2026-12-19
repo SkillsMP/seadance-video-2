@@ -85,4 +85,6 @@ export const localeMessagesPaths = [
   'pages/hotel-lobby-ai',
   'pages/seedance-2-5-flash',
   'pages/seedance-2-6',
+  'pages/seedance-2-6-flash',
+  'pages/seedance-3',
 ];

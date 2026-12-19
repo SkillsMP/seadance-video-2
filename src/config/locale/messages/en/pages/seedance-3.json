@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "Seedance 3.0 Release Date, News & API Status",
+    "description": "When is Seedance 3 coming out? Check the reported early 2027 window, what remains unconfirmed and how to identify a real Seedance 3.0 video generator."
+  },
+  "page": {
+    "title": "Seedance 3.0",
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Seedance 3.0",
+        "description": "Volcano Engine president Tan Dai said he expects Seedance 3.0 around Lunar New Year 2027, according to Sina Technology. He gave no exact release date.",
+        "buttons": [
+          {
+            "title": "Check release status",
+            "url": "#status"
+          },
+          {
+            "title": "Read the report in Chinese",
+            "url": "https://www.sina.cn/news/detail/5376780690002869.html",
+            "variant": "outline",
+            "target": "_blank"
+          }
+        ],
+        "tip": "Last checked December 19, 2026. Seadance Video does not offer a Seedance 3 generator."
+      },
+      "status": {
+        "block": "features",
+        "id": "status",
+        "title": "Seedance 3 release date and latest news",
+        "description": "The December event covered two different milestones. Here is what each means if you are planning a video project.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "December 16, 2026",
+            "description": "Volcano Engine introduced Seedance 2.6 and Flash. A demo from that launch needs an explicit 3.0 label before you can use it to judge the next model.",
+            "icon": "Calendar"
+          },
+          {
+            "title": "Early 2027",
+            "description": "The reported Lunar New Year window is an estimate. A launch announcement, access in a video app and public API availability can fall on different dates.",
+            "icon": "Clock"
+          },
+          {
+            "title": "API and pricing",
+            "description": "We could verify 2.6 and Flash entries in the BytePlus pricing table. We found no public Seedance 3.0 model ID or price there. Keep 3.0 out of fixed client quotes for now.",
+            "icon": "Code"
+          }
+        ]
+      },
+      "compare": {
+        "block": "features",
+        "id": "compare",
+        "title": "Seedance 3 vs 2.6: what to test at launch",
+        "description": "Save one 2.6 clip, its prompt and its input image. A repeatable shot will tell you more than two unrelated demo reels.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "Set up a reveal",
+            "description": "Try this prompt: A yellow taxi passes behind a stone column. Follow it until it emerges, then hold on the rear door as it stops under a streetlight.",
+            "icon": "Clapperboard"
+          },
+          {
+            "title": "Check continuity",
+            "description": "Compare the frames just before and after the column. Count the windows and check the door handle, wheel position and direction of travel.",
+            "icon": "Eye"
+          },
+          {
+            "title": "Compare usable takes",
+            "description": "Run the same prompt three times on each available model at the same resolution and duration. Divide the total charge by the number of clips that pass your checks.",
+            "icon": "Calculator"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Seedance 3.0 rumors, features and availability",
+        "items": [
+          {
+            "question": "Is Seedance 3 the same as Seedance 3.0?",
+            "answer": "Both names appear in discussions of the next Seedance video model. Seed3D 3.0 is a separate ByteDance model for 3D content. Its release does not establish a Seedance video launch."
+          },
+          {
+            "question": "Where is the official Seedance 3.0 website?",
+            "answer": "Start with the ByteDance Seed model directory linked below. Follow the product link from the directory and check the version in the model selector before buying credits."
+          },
+          {
+            "question": "Can I try a Seedance 3.0 AI video generator online?",
+            "answer": "We could not verify a public 3.0 generator in the sources checked. A waitlist or preview page may still send your prompt to an earlier model. Look for the version in the completed job details."
+          },
+          {
+            "question": "Are the features shared on Reddit confirmed?",
+            "answer": "Treat claims about maximum clip length, resolution and native audio as unverified until a model card specifies them. A finished video can include upscaling, edits or several clips joined together."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Choose a model for a project due today",
+        "description": "Compare the published 2.6 options or check the ByteDance directory for a new model listing.",
+        "buttons": [
+          {
+            "title": "ByteDance Seed models",
+            "url": "https://seed.bytedance.com/en/models/",
+            "target": "_blank"
+          },
+          {
+            "title": "Explore Seedance 2.6",
+            "url": "/seedance-2-6",
+            "variant": "outline"
+          },
+          {
+            "title": "Seedance 2.6 Flash",
+            "url": "/seedance-2-6-flash",
+            "variant": "outline"
+          }
+        ]
+      }
+    }
+  }
+}

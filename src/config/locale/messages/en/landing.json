@@ -96,6 +96,21 @@
               "target": "_self"
             },
             {
+              "title": "Seedance 3 Release News",
+              "url": "/seedance-3",
+              "target": "_self"
+            },
+            {
+              "title": "Seedance 2.6",
+              "url": "/seedance-2-6",
+              "target": "_self"
+            },
+            {
+              "title": "Seedance 2.6 Flash",
+              "url": "/seedance-2-6-flash",
+              "target": "_self"
+            },
+            {
               "title": "Seedance 2.5 Model Hub",
               "url": "/seedance-2-5",
               "target": "_self"

@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "title": "Seedance 2.6 Flash Pricing, API ID & Video Prompts",
+    "description": "Compare Seedance 2.6 Flash and Flagship costs for 5-second videos at 720p and 1080p. Find the BytePlus model ID and try three camera moves on one product shot."
+  },
+  "page": {
+    "title": "Seedance 2.6 Flash",
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Seedance 2.6 Flash",
+        "description": "How many drafts can you make for the price of one Flagship clip? At 1080p, three five-second Flash takes cost about $2.92 in the BytePlus example. One Flagship take costs about $3.01.",
+        "buttons": [
+          {
+            "title": "Compare video costs",
+            "url": "#pricing"
+          },
+          {
+            "title": "Try the prompts",
+            "url": "#prompts",
+            "variant": "outline"
+          }
+        ],
+        "tip": "These are BytePlus API estimates without video input. The generator on this site runs Seedance 2.0."
+      },
+      "pricing": {
+        "block": "features",
+        "id": "pricing",
+        "title": "Seedance 2.6 Flash vs Flagship pricing",
+        "description": "BytePlus estimates for a five-second, 16:9 video without video input, checked December 19, 2026. The examples use US dollars per clip.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "720p drafts",
+            "description": "Flash costs $0.486 per clip and Flagship costs $1.220. Ten Flash drafts come to $4.86. Use this size to choose a camera path before checking fine detail.",
+            "icon": "Video"
+          },
+          {
+            "title": "1080p delivery",
+            "description": "Flash costs $0.972 per clip and Flagship costs $3.013. For a product ad, pause at the closest frame and check whether the label stays legible.",
+            "icon": "Clapperboard"
+          },
+          {
+            "title": "4K output",
+            "description": "BytePlus lists 4K for Flagship at $4.860 per clip. Flash supports 720p and 1080p in this pricing table. If the brief requires native 4K, choose Flagship.",
+            "icon": "Layers"
+          }
+        ]
+      },
+      "prompts": {
+        "block": "features",
+        "id": "prompts",
+        "title": "Three prompts for the same product shot",
+        "description": "Start with the same photo of a blue perfume bottle on a walnut table. Keep the light and duration fixed. Change only the camera move.",
+        "columns": 3,
+        "items": [
+          {
+            "title": "Push in",
+            "description": "Move straight toward the blue bottle for four seconds. Stop with the label filling the center third of the frame. Hold for one second as sunlight catches the glass cap.",
+            "icon": "ZoomIn"
+          },
+          {
+            "title": "Slide sideways",
+            "description": "Slide the camera slowly to the right at table height. Keep the bottle centered as the window frame moves behind it. End with the cap against the dark wall.",
+            "icon": "MoveHorizontal"
+          },
+          {
+            "title": "Orbit the bottle",
+            "description": "Arc fifteen degrees around the bottle to the left. Keep the label facing the camera and the bottle still. Let the reflection travel across the curved glass.",
+            "icon": "RotateCw"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Seedance 2.6 Flash API and access",
+        "items": [
+          {
+            "question": "What is the BytePlus API model ID?",
+            "answer": "Look for dreamina-seedance-2-6-flash-261215 in ModelArk. The standard model uses dreamina-seedance-2-6-261215. Check which one your account can call before running a batch."
+          },
+          {
+            "question": "How much does a video reference add?",
+            "answer": "For the same five-second 720p Flash output, BytePlus estimates $0.525 with a two-to-four-second video input and $2.041 with a 30-second input. Trim the reference to the movement you need."
+          },
+          {
+            "question": "Is Flash faster than Flagship?",
+            "answer": "The pricing examples measure cost. To check speed on your account, time three identical requests per model from submission to download and compare the middle result for each."
+          },
+          {
+            "question": "Can I use Seedance 2.6 Flash free here?",
+            "answer": "This site has no Flash endpoint or free Flash credits. Check your provider’s trial terms and the model selected before you generate."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Test the shot before you spend on a batch",
+        "description": "Try one camera move in Seedance 2.0, then compare it with Flash on a provider that offers the model.",
+        "buttons": [
+          {
+            "title": "Try Seedance 2.0",
+            "url": "/seedance-2-0#generator"
+          },
+          {
+            "title": "Explore Seedance 2.6",
+            "url": "/seedance-2-6",
+            "variant": "outline"
+          },
+          {
+            "title": "BytePlus pricing",
+            "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing?redirect=1",
+            "variant": "outline",
+            "target": "_blank"
+          }
+        ]
+      }
+    }
+  }
+}

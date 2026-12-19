@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Seedance 2.6: Flagship vs Flash, API Access & Prompts",
+    "title": "Seedance 2.6 Pricing, Release Date & 2.6 vs 2.5",
     "description": "Explore ByteDance’s Seedance 2.6 launch, compare Flagship and Flash, check API access and pricing, and try three prompts for motion, editing and clip extension."
   },
   "page": {
@@ -44,9 +44,9 @@
             "description": "Try Flash for drafts. Time three variations of a camera move and count how many you would keep. Check the actual cost per usable take in your provider’s console."
           },
           {
-            "title": "Compare with Seedance 2.5",
+            "title": "Seedance 2.6 vs 2.5",
             "icon": "Layers",
-            "description": "Replay a 2.5 prompt that struggled with a moving camera or an extended shot. Compare the final frames, especially where an object passes behind another subject."
+            "description": "For five seconds at 1080p without video input, BytePlus estimates $3.013 for 2.6 and $2.843 for 2.5 at 16:9. To see if the extra $0.17 helps, repeat a shot where your subject disappears behind an object."
           }
         ]
       },
@@ -84,20 +84,20 @@
         "title": "Seedance 2.6 access, API and pricing",
         "items": [
           {
-            "question": "When was Seedance 2.6 announced?",
+            "question": "What was the Seedance 2.6 release date?",
             "answer": "Volcano Engine introduced Seedance 2.6 at the FORCE conference in Shanghai on December 16, 2026. The announcement covered two versions, Flagship and Flash."
           },
           {
             "question": "How can I use Seedance 2.6 online?",
-            "answer": "Check the model picker in your video platform for an explicit Seedance 2.6 entry. Confirm the selected version before spending credits. The generator linked on this page currently runs Seedance 2.0 workflows."
+            "answer": "If you use Higgsfield or Dreamina, look for Seedance 2.6 or 2.6 Flash in your account’s model picker. Check the credit estimate for that version before submitting. The generator linked here runs Seedance 2.0."
           },
           {
             "question": "Is the Seedance 2.6 API available?",
-            "answer": "At the launch, Volcano Engine said API access would follow. Check your provider’s model catalog for an enabled endpoint in your region and copy the exact model ID from its documentation. A Seedance 2.5 endpoint will still target 2.5."
+            "answer": "BytePlus lists dreamina-seedance-2-6-261215 for the standard model and dreamina-seedance-2-6-flash-261215 for Flash. Check ModelArk for access in your account and region."
           },
           {
             "question": "How much does Seedance 2.6 cost?",
-            "answer": "We do not offer a 2.6 plan or credit rate here. For a useful comparison, quote the same duration, resolution and audio settings for each version, then check how the provider bills reference video inputs."
+            "answer": "In the BytePlus examples checked December 19, 2026, a five-second 16:9 clip at 720p without video input costs about $1.22 on Flagship or $0.486 on Flash. These estimates are separate from Seadance Video credits."
           },
           {
             "question": "Will my Seedance 2.5 prompts work with 2.6?",
@@ -118,6 +118,22 @@
           {
             "title": "Explore Seedance 2.5",
             "url": "/seedance-2-5",
+            "variant": "outline"
+          },
+          {
+            "title": "Flash pricing and prompts",
+            "url": "/seedance-2-6-flash",
+            "variant": "outline"
+          },
+          {
+            "title": "Seedance 3 release news",
+            "url": "/seedance-3",
+            "variant": "outline"
+          },
+          {
+            "title": "BytePlus pricing",
+            "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing?redirect=1",
+            "target": "_blank",
             "variant": "outline"
           },
           {
